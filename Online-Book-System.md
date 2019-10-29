@@ -10,15 +10,15 @@ Decisions
 * Trello for planning, Slack for communication, GitHub
 * Group meeting in slack
 *online book system
--Creating frontend
--Creating backend(using PHP)
--Connect with Database(Sql)
--platform in framework
--Coding language PHP,Java
+i)Creating frontend
+ii)Creating backend(using PHP)
+iii)Connect with Database(Sql)
+iv)platform in framework
+vi)Coding language PHP,Java
 
 Actions
 =======
-* front end, backend, database, framework, coding work
+front end, backend, database, framework, coding work
 
 
 **Action**	        _[Allocated team member(s)]_    
