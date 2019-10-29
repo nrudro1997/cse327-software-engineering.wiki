@@ -21,7 +21,7 @@ Actions
 * front end, backend, database, framework, coding work
 
 
-**Action**	      ** Allocated team member(s)**      deadline
+**Action**	      _Allocated team member(s) _    deadline
 **Frontend**->   	_[RN, AB, SNS, Sah]_	   by    06/11/19,
 **Backend**->           _[RN, AB, SNS, Sah] _      by    20/11/19,
 **Database**->	        _[RN, AB, SNS, SAH]_       by    30/11/19,
