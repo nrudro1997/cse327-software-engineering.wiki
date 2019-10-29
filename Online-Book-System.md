@@ -9,12 +9,12 @@ Decisions
 * First, we will do the front end, back end, then database with php. In this way, we will create a website. We will communicate with slack with our team members and for task lists and cards, we will use trello. We also have to use github and GitHub wiki.
 * Trello for planning, Slack for communication, GitHub
 * Group meeting in slack
-*online book system
-Creating frontend
-Creating backend(using PHP)
-Connect with Database(Sql)
-Platform in framework
-Coding language PHP,Java
+* Online book system
+* Creating frontend
+* Creating backend(using PHP)
+*Connect with Database(Sql)
+* Platform in framework
+* Coding language PHP,Java
 
 Actions
 =======
