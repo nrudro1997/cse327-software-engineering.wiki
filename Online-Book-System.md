@@ -1,6 +1,6 @@
 
 Date/Location: 30-10-2019, NSU
-Attendees: Rudra Newaz (RN), Aniket Banik (AB), Sirajun Noor Shuvo (SNS), Shahriar Evan (SE)
+Attendees: Rudra Newaz (RN), Aniket Banik (AB), Sirajun Noor Shuvo (SNS), Shahariar Al hossain(SAH)
 Start Time: [4:20PM]
 End Time: [8:00PM]
 
@@ -22,10 +22,10 @@ Actions
 
 
 Action	        Allocated team member(s)    deadline
-Frontend	RN, AB, SNS, SE	            06/11/19
-Backend	        RN, AB, SNS, SE	            20/11/19
-Database	RN, AB, SNS, SE	            30/11/19
-Framework	RN, AB, SNS, SE	            09/12/19
-Coding work	RN, AB, SNS, SE	            20/12/19
+Frontend->	[RN, AB, SNS, Sah]	    06/11/19
+Backend-        [RN, AB, SNS, Sah]          20/11/19
+Database->	[RN, AB, SNS, SAH]          30/11/19
+Framework->	[RN, AB, SNS, SAH]	    09/12/19
+Coding work->	[RN, AB, SNS, SAH]	    20/12/19
 
 
