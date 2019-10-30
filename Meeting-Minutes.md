@@ -13,7 +13,7 @@ Decisions
 * Creating frontend
 * Creating backend(using PHP)
 *Connect with Database(Sql)
-* XML Design Platform for framework
+* Laravel for framework
 * Coding language PHP,Java
 
 Actions
