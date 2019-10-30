@@ -15,4 +15,4 @@ Decisions Needed
 
 *	For Front End : HTML, CSS, JavaScript, For Backend PHP, MySQL
 
-*	We will use XML Design framework.
+*	We will use Laravel for framework.
