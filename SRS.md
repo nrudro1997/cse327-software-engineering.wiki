@@ -25,11 +25,17 @@ This application is for the students who wants to read books of pdf version in o
 Product Functions:-
 This should support this:
 	User account
+
 	Log in
+
 	Log out
+
 	Recommended search
+
 	User History
+
 	Print archives
+
 	Links
 User Classes & Characteristics: -
 User Classes and Characteristics The user’s classes may be viewed from two perspectives. The first is from the perspective of “group”. Users are only member. Members can just get a service or reuse an existing service.  In addition to the privileges enjoyed by the member, he has the privilege to read all book what is available in our application. The second is from the perspective of services present in the group. In this case users are either a student or not.  Both group can get books for that application and they also can suggest a book in our application.
