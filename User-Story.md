@@ -2,21 +2,34 @@
 ID: Performance Functional Requirement  1
 
 TITLE: User Registration
+
 ACTOR: User
 PURPOSE: Register the user information
+
 OVERVIEW: Given that a user has accessed the website then the user should be able to register into the system. The user must provide Name, Password, Phone Number.
+
 TYPE: Primary function
+
 PRIORITY: High
+
 DEP: None
+
 COURSE OF EVENTS:
 I) Open the website
+
 II) Enter all the information
+
 III) Click on register
+
 ALTERNATIVE COURSE OF EVENTS:
 I) Email not match with registration, show error: Please provide a valid email
+
 II) Password is less than 6 digits, show error: Password must include at least 6 digits
+
 III) Any field left blank, show error: All the fields must be filled up
+
 IV) User type not selected, default type will be student.
+
 
 
 4.1.2 Functional requirement 
