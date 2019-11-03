@@ -4,11 +4,17 @@
 
 1.2 Intended audience:  This online engineering book system is for different types of readers. This document is intended for both users and customers to ensure them that this document is well meeting the need of the users. We are developing our project online engineering book system for all kinds of university. We are making this project as a team. In this team, there are-
 a) Project manager
+
 b) Developer
+
 c) Coder
+
 d) Tester
+
 e) Documentation writer
+
 f) User of the project
+
 The user can read the whole SRS document. For the project manager, the system features is very important because project manager can estimate the cost easily by referring to the SRS document. The project developer will refer to the SRS document. The tester must be aware of coding language. The document writer should write the qualitative document.
 
 1.3 Intended use:   This online engineering book system can be used by students of all department. Not only engineering student but also students of other department who want to read engineering books or who will take engineering course as open elective, can download from here. This system provides the members with online blocking of books capabilities and the Online Library System is up and running all day. Faculties can also use this for their purposes. It will be used like a online library system.
@@ -37,25 +43,37 @@ This should support this:
 	Print archives
 
 	Links
+
 User Classes & Characteristics: -
+
 User Classes and Characteristics The user’s classes may be viewed from two perspectives. The first is from the perspective of “group”. Users are only member. Members can just get a service or reuse an existing service.  In addition to the privileges enjoyed by the member, he has the privilege to read all book what is available in our application. The second is from the perspective of services present in the group. In this case users are either a student or not.  Both group can get books for that application and they also can suggest a book in our application.
 
 User Needs: -
+
 	Books availability
+
 	Smooth online system
+
 	User friendly
+
 	Some editions of same books
 
+
 Operating environment: -
+
 1.	Operating System:  Ubuntu, Linux mint, Windows 7, 8, 10 and Android 5.0, 6.0, 7.0, 8.0, 8.1
+
 2.	Hardware Platform: Android using devices should have minimum 512MB RAM.
+
 
 Design and Implementation Constraints: -
 
 Tools: - The website will contain the HTML files, images, videos, flash files, Databases, PHP.
 
 Time: - the time required to develop the website and the android app may exceed the estimated schedule if –
+
 o	Further features requests after the initial design stages.
+
 o	Hardware changes that impact performance etc.
 
 Agreement: - Students will be informed and students agreement will be made before registration for recording the microphone while using then voice search.
@@ -64,26 +82,41 @@ User Documentation: -
 This is to help the user’s admin and student level to maintain, update and use the ecommerce website easily.
 
 Admin Level:
+
 	 Login: need to type a user name and password, and then select user type “Admin” for login to the site as an admin.
+
 	The Admin Area: can make changes; add new books name in books chart, check for availability, and anything related to the website here.
+
 	 Logout: After finishing work, can logout from the site clicking the logout button at the right upper corner.
+
 Customer level:
+
 	 Registration: If Students wants to search the books then he/she must be registered, unregistered user can’t go to the application.
+
 	 Login: Customer have to login to the system by entering valid user name and password for the shopping.
+
 	Make list: Students can make the list of required books in the search option and the   searched items with all available versions and details will be appeared in the screen.
+
 	Multiple search: Students can make the list by just searching the names of the books properly.
+
 	Changes to Cart: Student can keep books to read in future in the chart item.
+
 	Logout: After ordering or surfing for the product customer has to logout.
+
 
 Assumptions and Dependencies:
 
 Working of the book needs Internet Connection.
 External Interface Requirements
- User Interfaces
+User Interfaces
 Various interfaces for the product could be-
+
 1.	Login Page
+
 2.	Registration Form
+
 3.	There will be a screen displaying information about books that the application having.
+
 
 Hardware Interfaces: -
 
@@ -93,31 +126,46 @@ Software Interfaces: -
 During our system development, we have to design both static and dynamic website interfaces, create website functions and a database system, edit photos and pictures, and print out reports, so it has a set of software requirements.
 The following are needed requirements.
 	Operating System: Windows/Linux/Mac any OS which supports networking.
+
 	Python
+
 	Django Framework.
+
 	PostgreSQL
+
 	Web browser.
+
 
 Communications Interfaces: 
 
 -The two parties should be connected by LAN or WAN for the communication purpose.
 
 User Characteristics 
+
 •	Guest/Anonymous: Nonmembers can visit the pages of website only.  
    
 •	Registered Members (customers) : Registered members can access all the functionalities provides on website. Register members have their own profiles
+
 •	Administrator: Admin has the authority to grant/delete registered members as well as view profiles
 
 Administrators
+
 	Admin should be able to insert, modify and delete books.
+
 	Can accept or reject a new user according to the library policy
+
 	Can get the information (status report) of any member who has borrowed a book.
+
 	Add and edit book categories and arrange books by categories.
+
 	Add and edit authors and publisher’s information.
+
 
 Normal Users (Library Members)
 •	Members should be provided with the updated information about the books catalog.
+
 •	Members are given access to check their accounts information and change it
+
 •	Members have the ability to search through books by subject, title, authors or any information related to the book.
 •	The customer may suggest a book to be brought to the library book collection.
 
@@ -128,11 +176,17 @@ User characteristics.
 
 Users of this library management system are members, librarians and the administrators who maintain the website. Members and librarians are assumed to have basic knowledge of computer and internet browsing. Administrators of the system should have more knowledge of internal modules of the system and are able to rectify small problems that may arise due to disk crashes, power failures and other catastrophe.
 Design and implementation constraints
+
 •	The information of all users, books and libraries must be stored in a database that is accessible by the website.
+
 •	MS sql server will be used as sql engine and database.
+
 •	The online library system is running 24 hours a day.
+
 •	Users may access from any computer that has internet browsing capabilities and an internet connection.
+
 •	Users must have their correct usernames and passwords to enter into their online accounts and do actions.
+
 
 Assumptions and Dependencies.
 
