@@ -316,3 +316,24 @@ V) Exit from the window.
 ALTERNATIVE COURSE OF EVENTS:
 I) If book not found, show error: “Please check the spelling For product”
 -ask for correct spelling ,Wait till correct spelling .
+
+4.1.12 Functional requirement
+ID: Performance Functional Requirement 12
+
+TITLE :  Add to saved list
+
+ACTOR: User
+
+PURPOSE: Save desired books and add those books in a save list to confirm those books whether saved or not.
+OVERVIEW: The user will confirm that their selected books are successfully saved in bucket list and their saved books will not remove until user clear that cart/list.
+
+Type: Primary function
+
+PRIORITY :  High
+
+DEP: PFR9, PFR10
+
+COURSE OF EVENTS:   Select books and save it in a list which is called save list.
+
+ALTERNATIVE COURSE OF EVENTS: Saved book capacity reached :  no more books can be saved!!
+
