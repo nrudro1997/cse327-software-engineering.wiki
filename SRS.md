@@ -1,5 +1,7 @@
 1.Introduction:   Online book system refers to a service wherein users rent books via the internet. In online engineering book system, students can easily download their various engineering books which helps them a lot.
+
 1.1 Purpose :   Our main purpose is to distribute soft copy of engineering books as pdf to the students. Users browse books online and have their choices downloaded, rather than physically visiting a library to borrow a book. This system will be so much time consuming. As it is totally free, student who are not able to purchase the book can get the pdf of that book easily and free. In addition to convenience, the service also offers an ease-of-use benefit to the students of all department specially engineering students. Students can also read online in this website. Students need to enter in this website with proper log in. All students can get knowledge for this website and pass their semester exams with good grades. Many rare engineering books will be uploaded here as students can find those books when they need it and download it. These are the main purposes of our project.
+
 1.2 Intended audience:  This online engineering book system is for different types of readers. This document is intended for both users and customers to ensure them that this document is well meeting the need of the users. We are developing our project online engineering book system for all kinds of university. We are making this project as a team. In this team, there are-
 a) Project manager
 b) Developer
