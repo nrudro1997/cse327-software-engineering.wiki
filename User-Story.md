@@ -207,7 +207,7 @@ ACTOR: Admin
 
 PURPOSE: View the admin dashboard
 
-OVERVIEW: The admin dashboard will show sales overview and analytics, recent activity and latest orders.
+OVERVIEW: The admin dashboard will show overview and analytics, recent activity and latest orders.
 
 TYPE: Primary function
 
