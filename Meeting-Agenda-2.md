@@ -11,7 +11,7 @@ Information Updates/Reminders
 
 Decisions Needed
 
-================
+=============================
 
 *	Decision about the tools that the team will use to create the ER-Diagram.
 
@@ -25,7 +25,7 @@ Decisions Needed
 
 General Items
 
-=============
+=============================
 *	Team will decide database tables and their attribute for database schema.
 
 *	Team will decide the relation between database tables.
