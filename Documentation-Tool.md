@@ -2,15 +2,15 @@
 
 # Communication : Slack
 
-# Task management : Trello
+# Task Management : Trello
 
-# Version control system :Git
+# Version Control System :Git
 
-# Frontend : CSS3,Bootstrap,HTML5,
+# FrontEnd : CSS3,Bootstrap,HTML5,
 
 # Language : PHP
 
-# Web framework : Laravel
+# Web Framework : Laravel
 
 # Database : Sql
 
