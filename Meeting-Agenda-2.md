@@ -14,7 +14,7 @@ Decisions
 * Creating backend(using PHP)
 *Connect with Database(Sql)
 * Laravel for framework
-* Coding language PHP,Java
+* Coding language PHP
 
 Actions
 =======
