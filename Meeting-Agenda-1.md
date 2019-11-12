@@ -16,16 +16,3 @@ Decisions
 * Laravel for framework
 * Coding language PHP
 
-Actions
-=======
-front end, backend, database, framework, coding work
-
-
-**Action**	        _[Allocated team member(s)]_    
-**Frontend**->   	_[RN, AB, SNS, Sah]_	         by    06/11/19,
-**Backend**->           _[RN, AB, SNS, Sah]_             by    20/11/19,
-**Database**->	        _[RN, AB, SNS, SAH]_             by    30/11/19,
-**Framework**->	        _[RN, AB, SNS, SAH]_	         by    09/12/19,
-**Coding work**->	_[RN, AB, SNS, SAH]_	         by    20/12/19
-
-
