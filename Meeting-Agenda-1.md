@@ -13,6 +13,6 @@ Decisions Needed
 
 ================
 
-*	For Front End : HTML, CSS, JavaScript, For Backend PHP, MySQL
+*	For Front End : HTML, CSS, For Backend PHP, MySQL
 
 *	We will use Laravel for framework.
