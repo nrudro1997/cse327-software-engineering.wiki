@@ -16,3 +16,25 @@ Decisions Needed
 *	For Front End : HTML, CSS, For Backend PHP, MySQL
 
 *	We will use Laravel for framework.
+
+Actions
+=======
+* Action-1: 2 members will add github wiki page.  
+* Action-2: 2 members will check coding standards.
+* Action-3: Each member individually will check documentation tools and then will decide which one to choose.
+
+Action
+Allocated team member(s)
+deadline
+
+Action-1
+SAH
+02/11/2019
+
+Action-2
+SNS, RN
+03/11/2019
+
+Action-3
+SAH, SNS, RN, AB
+03/11/2019
