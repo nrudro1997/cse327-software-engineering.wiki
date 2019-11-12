@@ -1,19 +1,19 @@
 
 
-Communication : Slack
+# Communication : Slack
 
-Task management : Trello
+# Task management : Trello
 
-Version control system :Git
+# Version control system :Git
 
-Frontend : CSS3,Bootstrap,HTML5,
+# Frontend : CSS3,Bootstrap,HTML5,
 
-Language : PHP
+# Language : PHP
 
-Web framework : Laravel
+# Web framework : Laravel
 
-Database : Sql
+# Database : Sql
 
-Testing : Pytest
+# Testing : Pytest
 
-Documentation : phpDocumentator and php.net 
+# Documentation : phpDocumentator and php.net 
