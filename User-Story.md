@@ -13,6 +13,8 @@ d) Email not match with registration, show error: Please provide a valid email
 e) Any field left blank, show error: All the fields must be filled up
 f) User type not selected, default type will be student.
 g) ) Password is less than 6 digits, show error: Password must include at least 6 digits.
+
+
 2) Story name: User Login
 As a: User
 Done by:
@@ -46,6 +48,7 @@ I want: User can search   the  desire book from the collection.
 So that: From the product page a user can be able to click on place to get the book. User can also bookmark the book for future search here. They can bookmark multiple books.
 Acceptance criteria:   a) Address must be valid, Admins will check for the validity of the address and manually send SMS to the user regarding the issue.
 b) Click on a Book (course of events).
+
 5) Story name: Account Page
 As a: User
 Done by:
