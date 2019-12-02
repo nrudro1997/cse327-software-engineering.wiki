@@ -1,3 +1,5 @@
+------------------
+
 <?php
 //Documentation
 //phpDoc
@@ -62,3 +64,4 @@ echo (maxElement($array));
 
 ?>
 
+---------
