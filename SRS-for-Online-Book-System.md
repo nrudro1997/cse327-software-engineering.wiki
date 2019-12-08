@@ -7,7 +7,7 @@
 
                                               1 Shahariar Al Hossain 1612391042
                                               2 Shirajun Nur Shuvo 1610802042
-                                              3 Aniket Banik Dada 1612719042
+                                              3 Aniket Banik  1612719042
                                               4 Rudra Newaz 1722161642
 
                                               North South University
