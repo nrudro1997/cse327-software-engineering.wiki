@@ -10,8 +10,6 @@
 
 # Language : PHP
 
-# Web Framework : Laravel
-
 # Database : Sql
 
 # Testing : Pytest
