@@ -1,18 +1,28 @@
 
-Date/Location: 30-10-2019, NSU
-Attendees: Rudra Newaz (RN), Aniket Banik (AB), Sirajun Noor Shuvo (SNS), Shahariar Al hossain(SAH)
-Start Time: [4:20PM]
-End Time: [8:00PM]
 
-Decisions
-=========
-* First, we will do the front end, back end, then database with php. In this way, we will create a website. We will communicate with slack with our team members and for task lists and cards, we will use trello. We also have to use github and GitHub wiki.
-* Trello for planning, Slack for communication, GitHub
-* Group meeting in slack
-* Online book system
-* Creating frontend
-* Creating backend(using PHP)
-*Connect with Database(Sql)
-* Laravel for framework
-* Coding language PHP
+Date/Location:30.10.2019 at 12:10 a.m. NSU.
 
+Information Updates/Reminders
+=============================
+
+The next 6-8 weeks, we are going to work on a project.
+
+Everyone should be able to use git, github wiki’s, Trello, Slack.
+
+Decisions Needed
+================
+
+Decision about the coding standards that the team will use in the project.
+
+Decision about the testing tools that the team will use in the project.
+
+General Items
+=============
+
+Need a Trello card created for this purpose and team. Actions and other details will be posted there. Someone needs to create and invite other team members.
+
+Allocate two/three team members to check coding standards. They should come up with at-least 2 coding standards.
+
+Allocate one/two team members to check unit testing tool(s). They should come up with at-least 2/3 tools (with advantages and disadvantages) for unit testing.
+
+Everyone should study about the coding standards and testing tools .
