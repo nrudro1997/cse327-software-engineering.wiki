@@ -15,7 +15,7 @@ Information Updates/Reminders
 
 *	For Front End : HTML, CSS, For Backend PHP, MySQL
 
-*	We will use Laravel for framework.
+
 
 Actions
 =======
