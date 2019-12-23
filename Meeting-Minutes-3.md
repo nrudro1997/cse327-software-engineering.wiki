@@ -2,7 +2,7 @@ Meeting minutes 3
 
 Date/Location: (08-09)-12-19, NSU
 
-Attendees: Shahariar Al Hossain(SAH), Sirajun noor shuvo(SNS), Rudra newaz(RN), Aniket banik(AB)
+Attendees: Shahariar Al Hossain(SAH), Sirajun noor shuvo(SNS), Aniket banik(AB), Rudra newaz(RN)
 
 Start Time: 9:00 AM
 
